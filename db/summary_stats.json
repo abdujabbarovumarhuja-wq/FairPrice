@@ -1,0 +1,1746 @@
+{
+  "meta": {
+    "source": "live_uzbekistan_retail",
+    "generated_at": "2026-12-19T06:35:20.862780+00:00",
+    "currency": "UZS",
+    "total_stores": 27,
+    "total_families": 23073,
+    "total_offers": 24720,
+    "total_cross_store_matches": 427,
+    "categories": [
+      {
+        "code": "food",
+        "name": {
+          "uz": "Oziq-ovqat",
+          "ru": "Продукты питания",
+          "en": "Groceries"
+        },
+        "families": 6867,
+        "products": 6867,
+        "offers": 6948,
+        "cross_store_matched": 24
+      },
+      {
+        "code": "electronics",
+        "name": {
+          "uz": "Texnika",
+          "ru": "Техника",
+          "en": "Electronics"
+        },
+        "families": 10535,
+        "products": 10535,
+        "offers": 11844,
+        "cross_store_matched": 361
+      },
+      {
+        "code": "medicine",
+        "name": {
+          "uz": "Dori-darmon",
+          "ru": "Здоровье и аптека",
+          "en": "Health & pharmacy"
+        },
+        "families": 5671,
+        "products": 5671,
+        "offers": 5928,
+        "cross_store_matched": 42
+      }
+    ],
+    "stores": [
+      {
+        "id": "radius_market",
+        "name": "Radius Market",
+        "type": "supermarket",
+        "city": "Toshkent",
+        "rating": 4.5,
+        "delivery_fee": 15000,
+        "free_delivery_from": 200000,
+        "min_order": 50000,
+        "delivery_days": 1,
+        "offers_count": 5339
+      },
+      {
+        "id": "gopharm",
+        "name": "GoPharm",
+        "type": "pharmacy",
+        "city": "Toshkent",
+        "rating": 4.5,
+        "delivery_fee": 15000,
+        "free_delivery_from": 150000,
+        "min_order": 30000,
+        "delivery_days": 1,
+        "offers_count": 4589
+      },
+      {
+        "id": "olcha",
+        "name": "Olcha.uz",
+        "type": "marketplace",
+        "city": "Toshkent",
+        "rating": 4.4,
+        "delivery_fee": 20000,
+        "free_delivery_from": 500000,
+        "min_order": 50000,
+        "delivery_days": 2,
+        "offers_count": 4401
+      },
+      {
+        "id": "texnomart",
+        "name": "Texnomart",
+        "type": "electronics",
+        "city": "Toshkent",
+        "rating": 4.6,
+        "delivery_fee": 35000,
+        "free_delivery_from": 1000000,
+        "min_order": 100000,
+        "delivery_days": 1,
+        "offers_count": 3671
+      },
+      {
+        "id": "mediapark",
+        "name": "Mediapark",
+        "type": "electronics",
+        "city": "Toshkent",
+        "rating": 4.6,
+        "delivery_fee": 35000,
+        "free_delivery_from": 1000000,
+        "min_order": 100000,
+        "delivery_days": 1,
+        "offers_count": 2693
+      },
+      {
+        "id": "idea_uz",
+        "name": "Idea.uz",
+        "type": "electronics",
+        "city": "Toshkent",
+        "rating": 4.6,
+        "delivery_fee": 35000,
+        "free_delivery_from": 1000000,
+        "min_order": 100000,
+        "delivery_days": 1,
+        "offers_count": 1776
+      },
+      {
+        "id": "korzinka",
+        "name": "Korzinka",
+        "type": "supermarket",
+        "city": "Toshkent",
+        "rating": 4.5,
+        "delivery_fee": 15000,
+        "free_delivery_from": 200000,
+        "min_order": 50000,
+        "delivery_days": 1,
+        "offers_count": 794
+      },
+      {
+        "id": "osonapteka",
+        "name": "OsonApteka (мин. цена аптек)",
+        "type": "pharmacy",
+        "city": "Toshkent",
+        "rating": 4.5,
+        "delivery_fee": 15000,
+        "free_delivery_from": 150000,
+        "min_order": 30000,
+        "delivery_days": 1,
+        "offers_count": 569
+      },
+      {
+        "id": "syrnaya_lavka",
+        "name": "Сырная лавка",
+        "type": "supermarket",
+        "city": "Toshkent",
+        "rating": 4.5,
+        "delivery_fee": 15000,
+        "free_delivery_from": 200000,
+        "min_order": 50000,
+        "delivery_days": 1,
+        "offers_count": 403
+      },
+      {
+        "id": "makro",
+        "name": "Makro",
+        "type": "supermarket",
+        "city": "Вся сеть",
+        "rating": 4.5,
+        "delivery_fee": 15000,
+        "free_delivery_from": 200000,
+        "min_order": 50000,
+        "delivery_days": 1,
+        "offers_count": 345
+      },
+      {
+        "id": "baraka",
+        "name": "Baraka Market",
+        "type": "supermarket",
+        "city": "Toshkent",
+        "rating": 4.5,
+        "delivery_fee": 15000,
+        "free_delivery_from": 200000,
+        "min_order": 50000,
+        "delivery_days": 1,
+        "offers_count": 55
+      },
+      {
+        "id": "havas",
+        "name": "Havas",
+        "type": "supermarket",
+        "city": "Toshkent",
+        "rating": 4.5,
+        "delivery_fee": 15000,
+        "free_delivery_from": 200000,
+        "min_order": 50000,
+        "delivery_days": 1,
+        "offers_count": 12
+      },
+      {
+        "id": "arzon_elmida_med_24_5259881049000004",
+        "name": "Elmida Med №24",
+        "type": "pharmacy",
+        "city": "Toshkent",
+        "rating": 4.7,
+        "delivery_fee": 15000,
+        "free_delivery_from": 150000,
+        "min_order": 30000,
+        "delivery_days": 1,
+        "offers_count": 6
+      },
+      {
+        "id": "arzon_kemzar_farm_352_5259881049000014",
+        "name": "Kemzar Farm №352",
+        "type": "pharmacy",
+        "city": "Toshkent",
+        "rating": 3.7,
+        "delivery_fee": 15000,
+        "free_delivery_from": 150000,
+        "min_order": 30000,
+        "delivery_days": 1,
+        "offers_count": 6
+      },
+      {
+        "id": "arzon_ulmex_farm_plus_353_5259881049000000",
+        "name": "Ulmex Farm Plus №353",
+        "type": "pharmacy",
+        "city": "Toshkent",
+        "rating": 4.9,
+        "delivery_fee": 15000,
+        "free_delivery_from": 150000,
+        "min_order": 30000,
+        "delivery_days": 1,
+        "offers_count": 5
+      },
+      {
+        "id": "arzon_tarvex_farm_251_5259881049000001",
+        "name": "Tarvex Farm №251",
+        "type": "pharmacy",
+        "city": "Toshkent",
+        "rating": 3.6,
+        "delivery_fee": 15000,
+        "free_delivery_from": 150000,
+        "min_order": 30000,
+        "delivery_days": 1,
+        "offers_count": 5
+      },
+      {
+        "id": "arzon_nurvex_farm_207_5259881049000002",
+        "name": "Nurvex Farm №207",
+        "type": "pharmacy",
+        "city": "Toshkent",
+        "rating": 4,
+        "delivery_fee": 15000,
+        "free_delivery_from": 150000,
+        "min_order": 30000,
+        "delivery_days": 1,
+        "offers_count": 5
+      },
+      {
+        "id": "arzon_altezo_farm_272_5259881049000005",
+        "name": "Altezo Farm №272",
+        "type": "pharmacy",
+        "city": "Toshkent",
+        "rating": 4.7,
+        "delivery_fee": 15000,
+        "free_delivery_from": 150000,
+        "min_order": 30000,
+        "delivery_days": 1,
+        "offers_count": 5
+      },
+      {
+        "id": "arzon_zarvin_dori_319_5259881049000007",
+        "name": "Zarvin Dori №319",
+        "type": "pharmacy",
+        "city": "Toshkent",
+        "rating": 4.1,
+        "delivery_fee": 15000,
+        "free_delivery_from": 150000,
+        "min_order": 30000,
+        "delivery_days": 1,
+        "offers_count": 5
+      },
+      {
+        "id": "arzon_altezo_dori_264_5259881049000008",
+        "name": "Altezo Dori №264",
+        "type": "pharmacy",
+        "city": "Toshkent",
+        "rating": 3.6,
+        "delivery_fee": 15000,
+        "free_delivery_from": 150000,
+        "min_order": 30000,
+        "delivery_days": 1,
+        "offers_count": 5
+      },
+      {
+        "id": "arzon_elmida_farm_plus_94_5259881049000010",
+        "name": "Elmida Farm Plus №94",
+        "type": "pharmacy",
+        "city": "Toshkent",
+        "rating": 5,
+        "delivery_fee": 15000,
+        "free_delivery_from": 150000,
+        "min_order": 30000,
+        "delivery_days": 1,
+        "offers_count": 5
+      },
+      {
+        "id": "arzon_orzuna_farm_plus_357_5259881049000011",
+        "name": "Orzuna Farm Plus №357",
+        "type": "pharmacy",
+        "city": "Toshkent",
+        "rating": 4.3,
+        "delivery_fee": 15000,
+        "free_delivery_from": 150000,
+        "min_order": 30000,
+        "delivery_days": 1,
+        "offers_count": 5
+      },
+      {
+        "id": "arzon_bexora_med_servis_294_5259881049000013",
+        "name": "Bexora Med Servis №294",
+        "type": "pharmacy",
+        "city": "Toshkent",
+        "rating": 4.4,
+        "delivery_fee": 15000,
+        "free_delivery_from": 150000,
+        "min_order": 30000,
+        "delivery_days": 1,
+        "offers_count": 5
+      },
+      {
+        "id": "arzon_dorvana_med_servis_28_5259881049000003",
+        "name": "Dorvana Med Servis №28",
+        "type": "pharmacy",
+        "city": "Toshkent",
+        "rating": 4.8,
+        "delivery_fee": 15000,
+        "free_delivery_from": 150000,
+        "min_order": 30000,
+        "delivery_days": 1,
+        "offers_count": 4
+      },
+      {
+        "id": "arzon_nurvex_farm_plus_38_5259881049000006",
+        "name": "Nurvex Farm Plus №38",
+        "type": "pharmacy",
+        "city": "Toshkent",
+        "rating": 4.3,
+        "delivery_fee": 15000,
+        "free_delivery_from": 150000,
+        "min_order": 30000,
+        "delivery_days": 1,
+        "offers_count": 4
+      },
+      {
+        "id": "arzon_mivora_pharm_222_5259881049000009",
+        "name": "Mivora Pharm №222",
+        "type": "pharmacy",
+        "city": "Toshkent",
+        "rating": 4.7,
+        "delivery_fee": 15000,
+        "free_delivery_from": 150000,
+        "min_order": 30000,
+        "delivery_days": 1,
+        "offers_count": 4
+      },
+      {
+        "id": "arzon_zarvin_dori_42_5259881049000012",
+        "name": "Zarvin Dori №42",
+        "type": "pharmacy",
+        "city": "Toshkent",
+        "rating": 4.7,
+        "delivery_fee": 15000,
+        "free_delivery_from": 150000,
+        "min_order": 30000,
+        "delivery_days": 1,
+        "offers_count": 4
+      }
+    ],
+    "note": "Real live retail prices collected from public Uzbekistan retail catalogs & APIs."
+  },
+  "csv_files_written": 23,
+  "top_cross_store_examples": {
+    "food": [
+      {
+        "family_id": "f04140",
+        "name": "Bella Panty Soft Verbena kundalik prokladkalari, 60 dona",
+        "brand": "",
+        "category_code": "food",
+        "subcategory": "Prokladkalar va tamponlar",
+        "pack": "60 шт",
+        "stores_count": 2,
+        "min_price": 31990,
+        "max_price": 44900,
+        "median_price": 38445,
+        "savings_uzs": 12910,
+        "savings_pct": 29,
+        "cheapest_store": "Radius Market",
+        "offers": [
+          {
+            "store_id": "radius_market",
+            "store_name": "Radius Market",
+            "price": 31990,
+            "old_price": null,
+            "unit_price": 533,
+            "name_in_store": "Bella Panty Soft Verbena kundalik prokladkalari, 60 dona",
+            "url": "https://radius.uz/product/c79ae9a5-146c-432c-b130-1702ea0b6e9d"
+          },
+          {
+            "store_id": "gopharm",
+            "store_name": "GoPharm",
+            "price": 44900,
+            "old_price": null,
+            "unit_price": 748,
+            "name_in_store": "Bella Panty soft verbena ежедневные прокладки №60",
+            "url": "https://gopharm.uz/product/ezednevnye-prokladki-bella-panty-soft-verbena-no60"
+          }
+        ]
+      },
+      {
+        "family_id": "f04693",
+        "name": "Bella Panty Soft Verbena kundalik prokladkalari, 20 dona",
+        "brand": "",
+        "category_code": "food",
+        "subcategory": "Prokladkalar va tamponlar",
+        "pack": "20 шт",
+        "stores_count": 2,
+        "min_price": 12990,
+        "max_price": 18000,
+        "median_price": 15495,
+        "savings_uzs": 5010,
+        "savings_pct": 28,
+        "cheapest_store": "Radius Market",
+        "offers": [
+          {
+            "store_id": "radius_market",
+            "store_name": "Radius Market",
+            "price": 12990,
+            "old_price": null,
+            "unit_price": 650,
+            "name_in_store": "Bella Panty Soft Verbena kundalik prokladkalari, 20 dona",
+            "url": "https://radius.uz/product/e16b030a-ad51-4b1d-9b55-108ea53b98d3"
+          },
+          {
+            "store_id": "gopharm",
+            "store_name": "GoPharm",
+            "price": 18000,
+            "old_price": null,
+            "unit_price": 900,
+            "name_in_store": "Bella Panty soft verbena ежедневные прокладки №20",
+            "url": "https://gopharm.uz/product/ezednevnye-prokladki-bella-panty-soft-verbena-no20"
+          }
+        ]
+      },
+      {
+        "family_id": "f00309",
+        "name": "Bella Panty Soft Tilia kundalik prokladkalari, 20 dona",
+        "brand": "",
+        "category_code": "food",
+        "subcategory": "Prokladkalar va tamponlar",
+        "pack": "20 шт",
+        "stores_count": 2,
+        "min_price": 12990,
+        "max_price": 17800,
+        "median_price": 15395,
+        "savings_uzs": 4810,
+        "savings_pct": 27,
+        "cheapest_store": "Radius Market",
+        "offers": [
+          {
+            "store_id": "radius_market",
+            "store_name": "Radius Market",
+            "price": 12990,
+            "old_price": null,
+            "unit_price": 650,
+            "name_in_store": "Bella Panty Soft Tilia kundalik prokladkalari, 20 dona",
+            "url": "https://radius.uz/product/0fa83121-996e-4edd-9e1e-c997e7e269e5"
+          },
+          {
+            "store_id": "gopharm",
+            "store_name": "GoPharm",
+            "price": 17800,
+            "old_price": null,
+            "unit_price": 890,
+            "name_in_store": "Bella Panty soft tilia ежедневные прокладки №20",
+            "url": "https://gopharm.uz/product/ezednevnye-prokladki-bella-panty-soft-tilia-no20"
+          }
+        ]
+      },
+      {
+        "family_id": "f06032",
+        "name": "Каша овсяная Увелка быстрого приготовления с клубникой (Моя Овсянушка) 0,04*5",
+        "brand": "Увелка",
+        "category_code": "food",
+        "subcategory": "Продукты питания",
+        "pack": "200 г",
+        "stores_count": 2,
+        "min_price": 19900,
+        "max_price": 24950,
+        "median_price": 22425,
+        "savings_uzs": 5050,
+        "savings_pct": 20,
+        "cheapest_store": "Baraka Market",
+        "offers": [
+          {
+            "store_id": "baraka",
+            "store_name": "Baraka Market",
+            "price": 19900,
+            "old_price": 25900,
+            "unit_price": 99500,
+            "name_in_store": "Каша овсяная Увелка быстрого приготовления с клубникой (Моя Овсянушка) 0,04*5",
+            "url": "https://shopuz.app/ru/tashkent/p/59-kasha"
+          },
+          {
+            "store_id": "makro",
+            "store_name": "Makro",
+            "price": 24950,
+            "old_price": 31990,
+            "unit_price": 124750,
+            "name_in_store": "Каша овсяная Увелка быстрого приготовления, ассорти «Лесные ягоды», 200 г",
+            "url": "https://makromarket.uz/catalog"
+          }
+        ]
+      },
+      {
+        "family_id": "f03328",
+        "name": "Deonica Nevidimiy antiperspiranti, 200 ml",
+        "brand": "",
+        "category_code": "food",
+        "subcategory": "Dezodarantlar",
+        "pack": "200 мл",
+        "stores_count": 2,
+        "min_price": 26990,
+        "max_price": 31000,
+        "median_price": 28995,
+        "savings_uzs": 4010,
+        "savings_pct": 13,
+        "cheapest_store": "Radius Market",
+        "offers": [
+          {
+            "store_id": "radius_market",
+            "store_name": "Radius Market",
+            "price": 26990,
+            "old_price": null,
+            "unit_price": 134950,
+            "name_in_store": "Deonica Nevidimiy antiperspiranti, 200 ml",
+            "url": "https://radius.uz/product/a07454a6-3525-458f-8214-0a16147ddb70"
+          },
+          {
+            "store_id": "gopharm",
+            "store_name": "GoPharm",
+            "price": 31000,
+            "old_price": null,
+            "unit_price": 155000,
+            "name_in_store": "Антиперспирант спрей DEONICA Невидимый 200мл",
+            "url": "https://gopharm.uz/product/antiperspirant-sprej-deonica-nevidimyj-200ml"
+          }
+        ]
+      },
+      {
+        "family_id": "f03136",
+        "name": "Huggies Ultra Comfort tagliklari, 5-o'lcham (12–22 kg), qizlar uchun, 15 dona",
+        "brand": "Huggies",
+        "category_code": "food",
+        "subcategory": "Tagliklar va salfetkalar",
+        "pack": "22 кг",
+        "stores_count": 2,
+        "min_price": 66990,
+        "max_price": 76000,
+        "median_price": 71495,
+        "savings_uzs": 9010,
+        "savings_pct": 12,
+        "cheapest_store": "Radius Market",
+        "offers": [
+          {
+            "store_id": "radius_market",
+            "store_name": "Radius Market",
+            "price": 66990,
+            "old_price": null,
+            "unit_price": 3045,
+            "name_in_store": "Huggies Ultra Comfort tagliklari, 5-o'lcham (12–22 kg), qizlar uchun, 15 dona",
+            "url": "https://radius.uz/product/97f0d4e9-10a8-4700-ba24-2dc6a511ad6f"
+          },
+          {
+            "store_id": "gopharm",
+            "store_name": "GoPharm",
+            "price": 76000,
+            "old_price": null,
+            "unit_price": 5067,
+            "name_in_store": "Подгузники Huggies Ultra Comfort (5) Conv Girl №15",
+            "url": "https://gopharm.uz/product/podguzniki-huggies-ultra-comfort-5-conv-girl-no15"
+          }
+        ]
+      },
+      {
+        "family_id": "f04509",
+        "name": "Kotex Ultraslim Deo kundalik prokladkalari, 56 dona",
+        "brand": "",
+        "category_code": "food",
+        "subcategory": "Продукты питания",
+        "pack": "56 шт",
+        "stores_count": 2,
+        "min_price": 38990,
+        "max_price": 44200,
+        "median_price": 41595,
+        "savings_uzs": 5210,
+        "savings_pct": 12,
+        "cheapest_store": "Radius Market",
+        "offers": [
+          {
+            "store_id": "radius_market",
+            "store_name": "Radius Market",
+            "price": 38990,
+            "old_price": null,
+            "unit_price": 696,
+            "name_in_store": "Kotex Ultraslim Deo kundalik prokladkalari, 56 dona",
+            "url": "https://radius.uz/product/d908aac5-34ae-41f7-87b2-6ec9f3b7abad"
+          },
+          {
+            "store_id": "gopharm",
+            "store_name": "GoPharm",
+            "price": 44200,
+            "old_price": null,
+            "unit_price": null,
+            "name_in_store": "Прокладки ежедн. Котекс Ультратонкие Део 56х16",
+            "url": "https://gopharm.uz/product/prokladki-ezhedn-koteks-ultratonkie-deo-56h16"
+          }
+        ]
+      },
+      {
+        "family_id": "f03864",
+        "name": "Deonica Nature Protection antiperspiranti, 200 ml",
+        "brand": "",
+        "category_code": "food",
+        "subcategory": "Dezodarantlar",
+        "pack": "200 мл",
+        "stores_count": 2,
+        "min_price": 26990,
+        "max_price": 30600,
+        "median_price": 28795,
+        "savings_uzs": 3610,
+        "savings_pct": 12,
+        "cheapest_store": "Radius Market",
+        "offers": [
+          {
+            "store_id": "radius_market",
+            "store_name": "Radius Market",
+            "price": 26990,
+            "old_price": null,
+            "unit_price": 134950,
+            "name_in_store": "Deonica Nature Protection antiperspiranti, 200 ml",
+            "url": "https://radius.uz/product/ba16b71f-bb5e-4760-b48d-b580c9f5b851"
+          },
+          {
+            "store_id": "gopharm",
+            "store_name": "GoPharm",
+            "price": 30600,
+            "old_price": null,
+            "unit_price": 153000,
+            "name_in_store": "Антиперспирант спрей DEONICA Nature Protection 200мл",
+            "url": "https://gopharm.uz/product/antiperspirant-sprej-deonica-nature-protection-200ml"
+          }
+        ]
+      }
+    ],
+    "electronics": [
+      {
+        "family_id": "f08300",
+        "name": "Хозяйственный пылесос Karcher WD 3 V-17/4/20 (Пластик)",
+        "brand": "Karcher",
+        "category_code": "electronics",
+        "subcategory": "Пылесосы",
+        "pack": "1 шт",
+        "stores_count": 4,
+        "min_price": 1582000,
+        "max_price": 2552083,
+        "median_price": 1699000,
+        "savings_uzs": 970083,
+        "savings_pct": 38,
+        "cheapest_store": "Texnomart",
+        "offers": [
+          {
+            "store_id": "texnomart",
+            "store_name": "Texnomart",
+            "price": 1582000,
+            "old_price": null,
+            "unit_price": null,
+            "name_in_store": "Хозяйственный пылесос Karcher WD 3 V-17/4/20 (Пластик)",
+            "url": "https://texnomart.uz/ru/product/detail/358288/"
+          },
+          {
+            "store_id": "idea_uz",
+            "store_name": "Idea.uz",
+            "price": 1599000,
+            "old_price": null,
+            "unit_price": null,
+            "name_in_store": "Хозяйственный пылесос Karcher WD 3 S V-17/4/20 (YSY) *EU",
+            "url": "https://idea.uz/product/7988-hozyajstvennyj-pylesos-karcher-wd-3-s-v-17-4-20-ysy-eu"
+          },
+          {
+            "store_id": "mediapark",
+            "store_name": "Mediapark",
+            "price": 1610000,
+            "old_price": null,
+            "unit_price": null,
+            "name_in_store": "Хозяйственный пылесос Karcher WD 3 S V-17/4/20",
+            "url": "https://mediapark.uz/products/view/hozyaystvennyy-pylesos-wd-3-s-v-17-4-20-27456"
+          },
+          {
+            "store_id": "texnomart",
+            "store_name": "Texnomart",
+            "price": 1699000,
+            "old_price": null,
+            "unit_price": null,
+            "name_in_store": "Хозяйственный пылесос Karcher WD 3 V-17/4/20",
+            "url": "https://texnomart.uz/ru/product/detail/359518/"
+          },
+          {
+            "store_id": "idea_uz",
+            "store_name": "Idea.uz",
+            "price": 1899000,
+            "old_price": null,
+            "unit_price": null,
+            "name_in_store": "Хозяйственный пылесос Karcher WD 3 V-17/4/20 (YYY)",
+            "url": "https://idea.uz/product/10558-hozyajstvennyj-pylesos-karcher-wd-3-v-17-4-20-yyy"
+          },
+          {
+            "store_id": "texnomart",
+            "store_name": "Texnomart",
+            "price": 2299000,
+            "old_price": null,
+            "unit_price": null,
+            "name_in_store": "Хозяйственный пылесос Karcher WD 3 S V-17/4/20 (YSY) *EU",
+            "url": "https://texnomart.uz/ru/product/detail/356961/"
+          },
+          {
+            "store_id": "olcha",
+            "store_name": "Olcha.uz",
+            "price": 2552083,
+            "old_price": null,
+            "unit_price": null,
+            "name_in_store": "Хозяйственный пылесос Karcher WD 3 S V-17/4/20",
+            "url": "https://olcha.uz/ru/product/view/xozyaistvennyi-pylesos-karcher-wd-3-s-v-17420-1"
+          }
+        ]
+      },
+      {
+        "family_id": "f06958",
+        "name": "Смартфон Xiaomi Redmi Note 17 Pro Max Purple 8/128GB",
+        "brand": "Xiaomi",
+        "category_code": "electronics",
+        "subcategory": "Смартфоны",
+        "pack": "1 шт",
+        "stores_count": 4,
+        "min_price": 5044074,
+        "max_price": 6823000,
+        "median_price": 5699000,
+        "savings_uzs": 1778926,
+        "savings_pct": 26,
+        "cheapest_store": "Olcha.uz",
+        "offers": [
+          {
+            "store_id": "olcha",
+            "store_name": "Olcha.uz",
+            "price": 5044074,
+            "old_price": null,
+            "unit_price": null,
+            "name_in_store": "Смартфон Xiaomi Redmi Note 17 Pro Max Purple 8/128GB",
+            "url": "https://olcha.uz/ru/product/view/smartfon-xiaomi-redmi-note-17-pro-max-purple-8128gb"
+          },
+          {
+            "store_id": "olcha",
+            "store_name": "Olcha.uz",
+            "price": 5044074,
+            "old_price": null,
+            "unit_price": null,
+            "name_in_store": "Смартфон Xiaomi Redmi Note 17 Pro Max Green 8/128GB",
+            "url": "https://olcha.uz/ru/product/view/smartfon-xiaomi-redmi-note-17-pro-max-green-8128gb"
+          },
+          {
+            "store_id": "olcha",
+            "store_name": "Olcha.uz",
+            "price": 5044074,
+            "old_price": null,
+            "unit_price": null,
+            "name_in_store": "Смартфон Xiaomi Redmi Note 17 Pro Max Black 8/128GB",
+            "url": "https://olcha.uz/ru/product/view/smartfon-xiaomi-redmi-note-17-pro-max-black-8128gb"
+          },
+          {
+            "store_id": "olcha",
+            "store_name": "Olcha.uz",
+            "price": 5235000,
+            "old_price": null,
+            "unit_price": null,
+            "name_in_store": "Смартфон Xiaomi Redmi Note 17 Pro Max Cloud Blush 8/128GB",
+            "url": "https://olcha.uz/ru/product/view/smartfon-xiaomi-redmi-note-17-pro-max-cloud-blush-8128gb"
+          },
+          {
+            "store_id": "idea_uz",
+            "store_name": "Idea.uz",
+            "price": 5699000,
+            "old_price": null,
+            "unit_price": null,
+            "name_in_store": "Смартфон Xiaomi Redmi Note 17 Pro Max 5G 8/128 Cloud Blush",
+            "url": "https://idea.uz/product/12248-smartfon-xiaomi-redmi-note-17-pro-max-5g-8-128-cloud-blush"
+          },
+          {
+            "store_id": "idea_uz",
+            "store_name": "Idea.uz",
+            "price": 5699000,
+            "old_price": null,
+            "unit_price": null,
+            "name_in_store": "Смартфон Xiaomi Redmi Note 17 Pro Max 5G 8/128 Black",
+            "url": "https://idea.uz/product/12249-smartfon-xiaomi-redmi-note-17-pro-max-5g-8-128-black"
+          },
+          {
+            "store_id": "idea_uz",
+            "store_name": "Idea.uz",
+            "price": 5699000,
+            "old_price": null,
+            "unit_price": null,
+            "name_in_store": "Смартфон Xiaomi Redmi Note 17 Pro Max 5G 8/128 Purple",
+            "url": "https://idea.uz/product/12257-smartfon-xiaomi-redmi-note-17-pro-max-5g-8-128-purple"
+          },
+          {
+            "store_id": "mediapark",
+            "store_name": "Mediapark",
+            "price": 5984000,
+            "old_price": null,
+            "unit_price": null,
+            "name_in_store": "Смартфон Xiaomi Redmi Note 17 Pro Max 5G 8/256GB Purple",
+            "url": "https://mediapark.uz/products/view/smartfon-xiaomi-redmi-note-17-pro-max-5g-8-256-purple-62154"
+          },
+          {
+            "store_id": "idea_uz",
+            "store_name": "Idea.uz",
+            "price": 5999000,
+            "old_price": null,
+            "unit_price": null,
+            "name_in_store": "Смартфон Xiaomi Redmi Note 17 Pro Max 5G 8/256 Black",
+            "url": "https://idea.uz/product/12128-smartfon-xiaomi-redmi-note-17-pro-max-5g-8-256-black"
+          },
+          {
+            "store_id": "idea_uz",
+            "store_name": "Idea.uz",
+            "price": 5999000,
+            "old_price": null,
+            "unit_price": null,
+            "name_in_store": "Смартфон Xiaomi Redmi Note 17 Pro Max 5G 8/256 Cloud Blush",
+            "url": "https://idea.uz/product/12129-smartfon-xiaomi-redmi-note-17-pro-max-5g-8-256-cloud-blush"
+          },
+          {
+            "store_id": "mediapark",
+            "store_name": "Mediapark",
+            "price": 6499000,
+            "old_price": null,
+            "unit_price": null,
+            "name_in_store": "Смартфон Xiaomi Redmi Note 17 Pro Max 5G 8/512GB Black",
+            "url": "https://mediapark.uz/products/view/smartfon-xiaomi-redmi-note-17-pro-max-5g-8-512-black-62153"
+          },
+          {
+            "store_id": "texnomart",
+            "store_name": "Texnomart",
+            "price": 6823000,
+            "old_price": null,
+            "unit_price": null,
+            "name_in_store": "Xiaomi Redmi Note 17 Pro Max 8/512GB Черный",
+            "url": "https://texnomart.uz/ru/product/detail/360191/"
+          }
+        ]
+      },
+      {
+        "family_id": "f08137",
+        "name": "Умная колонка Яндекс Станция Мини 3 с Алисой, Черный, 12 Вт",
+        "brand": "",
+        "category_code": "electronics",
+        "subcategory": "Станция Мини 3 | 3 Про",
+        "pack": "1 шт",
+        "stores_count": 4,
+        "min_price": 1399000,
+        "max_price": 1900000,
+        "median_price": 1449000,
+        "savings_uzs": 501000,
+        "savings_pct": 26,
+        "cheapest_store": "Texnomart",
+        "offers": [
+          {
+            "store_id": "texnomart",
+            "store_name": "Texnomart",
+            "price": 1399000,
+            "old_price": null,
+            "unit_price": null,
+            "name_in_store": "Умная колонка Яндекс Станция Мини 3 с Алисой, Черный, 12 Вт",
+            "url": "https://texnomart.uz/ru/product/detail/358967/"
+          },
+          {
+            "store_id": "texnomart",
+            "store_name": "Texnomart",
+            "price": 1399000,
+            "old_price": null,
+            "unit_price": null,
+            "name_in_store": "Умная колонка Яндекс Станция Мини 3 с Алисой, Серый, 12 Вт",
+            "url": "https://texnomart.uz/ru/product/detail/358313/"
+          },
+          {
+            "store_id": "texnomart",
+            "store_name": "Texnomart",
+            "price": 1399000,
+            "old_price": null,
+            "unit_price": null,
+            "name_in_store": "Умная колонка Яндекс Станция Мини 3 с Алисой, Лиловый, 12 Вт",
+            "url": "https://texnomart.uz/ru/product/detail/358314/"
+          },
+          {
+            "store_id": "idea_uz",
+            "store_name": "Idea.uz",
+            "price": 1499000,
+            "old_price": null,
+            "unit_price": null,
+            "name_in_store": "Умная колонка Яндекс станция Мини 3 с Алисей на YaGPT черный YNDX-00027",
+            "url": "https://idea.uz/product/11555-umnaya-kolonka-yandeks-stanciya-mini-3-s-alisej-na-yagpt-chernyj-yndx-00027"
+          },
+          {
+            "store_id": "olcha",
+            "store_name": "Olcha.uz",
+            "price": 1690000,
+            "old_price": null,
+            "unit_price": null,
+            "name_in_store": "Умная колонка Яндекс Станция Мини 3 Про YNDX-00059, Алиса, Zigbee, часы",
+            "url": "https://olcha.uz/ru/product/view/umnaya-kolonka-yandeks-stanciya-mini-3-pro-yndx-00059-alisa-zigbee-casy-spphone-2866"
+          },
+          {
+            "store_id": "mediapark",
+            "store_name": "Mediapark",
+            "price": 1900000,
+            "old_price": null,
+            "unit_price": null,
+            "name_in_store": "Умная колонка Яндекс Станция Мини 3 Про (YNDX-00059) Blue",
+            "url": "https://mediapark.uz/products/view/umnaya-kolonka-yandeks-stantsiya-mini-3-pro-yndx-00059-blue-34236"
+          }
+        ]
+      },
+      {
+        "family_id": "f08415",
+        "name": "Пароочиститель Karcher SC 1 EU",
+        "brand": "Karcher",
+        "category_code": "electronics",
+        "subcategory": "Karcher  в Ташкенте",
+        "pack": "1 шт",
+        "stores_count": 3,
+        "min_price": 900000,
+        "max_price": 1822917,
+        "median_price": 1350000,
+        "savings_uzs": 922917,
+        "savings_pct": 51,
+        "cheapest_store": "Mediapark",
+        "offers": [
+          {
+            "store_id": "mediapark",
+            "store_name": "Mediapark",
+            "price": 900000,
+            "old_price": null,
+            "unit_price": null,
+            "name_in_store": "Пароочиститель Karcher SC 1 EU",
+            "url": "https://mediapark.uz/products/view/paroochistitel-sc-1-eu-27413"
+          },
+          {
+            "store_id": "texnomart",
+            "store_name": "Texnomart",
+            "price": 1350000,
+            "old_price": null,
+            "unit_price": null,
+            "name_in_store": "Пароочиститель Karcher SC 1 *EU",
+            "url": "https://texnomart.uz/ru/product/detail/357173/"
+          },
+          {
+            "store_id": "olcha",
+            "store_name": "Olcha.uz",
+            "price": 1822917,
+            "old_price": 1918860,
+            "unit_price": null,
+            "name_in_store": "Пароочиститель Karcher SC 1 EU",
+            "url": "https://olcha.uz/ru/product/view/paroocistitel-karcher-sc-1-eu"
+          }
+        ]
+      },
+      {
+        "family_id": "f08306",
+        "name": "Пылесос хозяйственный KARCHER WD 5 V-25/5/22 1.628-300.0",
+        "brand": "Karcher",
+        "category_code": "electronics",
+        "subcategory": "Karcher  в Ташкенте",
+        "pack": "1 шт",
+        "stores_count": 3,
+        "min_price": 2340000,
+        "max_price": 4290000,
+        "median_price": 2580000,
+        "savings_uzs": 1950000,
+        "savings_pct": 45,
+        "cheapest_store": "Mediapark",
+        "offers": [
+          {
+            "store_id": "mediapark",
+            "store_name": "Mediapark",
+            "price": 2340000,
+            "old_price": null,
+            "unit_price": null,
+            "name_in_store": "Пылесос хозяйственный KARCHER WD 5 V-25/5/22 1.628-300.0",
+            "url": "https://mediapark.uz/products/view/pylesos-hozyaystvennyy-karcher-wd-5-v-25-5-22-1-628-300-0-33953"
+          },
+          {
+            "store_id": "idea_uz",
+            "store_name": "Idea.uz",
+            "price": 2499000,
+            "old_price": null,
+            "unit_price": null,
+            "name_in_store": "Хозяйственный пылесос Karcher WD 5 V-25/5/22 (YYY) *EU",
+            "url": "https://idea.uz/product/7989-hozyajstvennyj-pylesos-karcher-wd-5-v-25-5-22-yyy-eu"
+          },
+          {
+            "store_id": "mediapark",
+            "store_name": "Mediapark",
+            "price": 2580000,
+            "old_price": null,
+            "unit_price": null,
+            "name_in_store": "Пылесос хозяйственный KARCHER WD 5 S V-25/5/22 1.628-350.0",
+            "url": "https://mediapark.uz/products/view/pylesos-hozyaystvennyy-karcher-wd-5-s-v-25-5-22-1-628-350-0-33827"
+          },
+          {
+            "store_id": "texnomart",
+            "store_name": "Texnomart",
+            "price": 2899000,
+            "old_price": null,
+            "unit_price": null,
+            "name_in_store": "Хозяйственный пылесос Karcher WD 5 V-25/5/22",
+            "url": "https://texnomart.uz/ru/product/detail/359519/"
+          },
+          {
+            "store_id": "texnomart",
+            "store_name": "Texnomart",
+            "price": 4290000,
+            "old_price": null,
+            "unit_price": null,
+            "name_in_store": "Хозяйственный пылесос Karcher WD 5 S V-25/5/22",
+            "url": "https://texnomart.uz/ru/product/detail/357912/"
+          }
+        ]
+      },
+      {
+        "family_id": "f09203",
+        "name": "Электрочайник BRAUN WK3100WH",
+        "brand": "Braun",
+        "category_code": "electronics",
+        "subcategory": "Чайники  в Ташкенте",
+        "pack": "1 шт",
+        "stores_count": 3,
+        "min_price": 469000,
+        "max_price": 799000,
+        "median_price": 549000,
+        "savings_uzs": 330000,
+        "savings_pct": 41,
+        "cheapest_store": "Mediapark",
+        "offers": [
+          {
+            "store_id": "mediapark",
+            "store_name": "Mediapark",
+            "price": 469000,
+            "old_price": null,
+            "unit_price": null,
+            "name_in_store": "Электрочайник BRAUN WK3100WH",
+            "url": "https://mediapark.uz/products/view/elektrochaynik-braun-wk3100wh-23623"
+          },
+          {
+            "store_id": "texnomart",
+            "store_name": "Texnomart",
+            "price": 549000,
+            "old_price": null,
+            "unit_price": null,
+            "name_in_store": "Электрочайник Braun WK3100WH",
+            "url": "https://texnomart.uz/ru/product/detail/107293/"
+          },
+          {
+            "store_id": "idea_uz",
+            "store_name": "Idea.uz",
+            "price": 799000,
+            "old_price": null,
+            "unit_price": null,
+            "name_in_store": "Электрочайник Braun WK3100WH",
+            "url": "https://idea.uz/product/7755-elektrochajnik-braun-wk3100wh"
+          }
+        ]
+      },
+      {
+        "family_id": "f11639",
+        "name": "Мультиварка Tefal RK901832",
+        "brand": "Tefal",
+        "category_code": "electronics",
+        "subcategory": "Мультиварки",
+        "pack": "1 шт",
+        "stores_count": 3,
+        "min_price": 2481000,
+        "max_price": 3702000,
+        "median_price": 2999000,
+        "savings_uzs": 1221000,
+        "savings_pct": 33,
+        "cheapest_store": "Olcha.uz",
+        "offers": [
+          {
+            "store_id": "olcha",
+            "store_name": "Olcha.uz",
+            "price": 2481000,
+            "old_price": null,
+            "unit_price": null,
+            "name_in_store": "Мультиварка Tefal RK901832",
+            "url": "https://olcha.uz/ru/product/view/multivarka-tefal-rk901832"
+          },
+          {
+            "store_id": "idea_uz",
+            "store_name": "Idea.uz",
+            "price": 2999000,
+            "old_price": null,
+            "unit_price": null,
+            "name_in_store": "Мультиварка Tefal RK901832",
+            "url": "https://idea.uz/product/1764-mul-tivarka-tefal-rk901832"
+          },
+          {
+            "store_id": "mediapark",
+            "store_name": "Mediapark",
+            "price": 3702000,
+            "old_price": null,
+            "unit_price": null,
+            "name_in_store": "Мультиварка Tefal RK901832",
+            "url": "https://mediapark.uz/products/view/multivarka-tefal-rk901832-2923"
+          }
+        ]
+      },
+      {
+        "family_id": "f08150",
+        "name": "Музыкальный центр Sony MHC-V13",
+        "brand": "Sony",
+        "category_code": "electronics",
+        "subcategory": "Музыкальные системы",
+        "pack": "1 шт",
+        "stores_count": 3,
+        "min_price": 3570000,
+        "max_price": 4999000,
+        "median_price": 4863000,
+        "savings_uzs": 1429000,
+        "savings_pct": 29,
+        "cheapest_store": "Olcha.uz",
+        "offers": [
+          {
+            "store_id": "olcha",
+            "store_name": "Olcha.uz",
+            "price": 3570000,
+            "old_price": null,
+            "unit_price": null,
+            "name_in_store": "Музыкальный центр Sony MHC-V13",
+            "url": "https://olcha.uz/ru/product/view/muzykalnyy-tsentr-sony-mhc-v13"
+          },
+          {
+            "store_id": "texnomart",
+            "store_name": "Texnomart",
+            "price": 4863000,
+            "old_price": null,
+            "unit_price": null,
+            "name_in_store": "Музыкальный центр Sony MHC-V13",
+            "url": "https://texnomart.uz/ru/product/detail/358598/"
+          },
+          {
+            "store_id": "idea_uz",
+            "store_name": "Idea.uz",
+            "price": 4999000,
+            "old_price": null,
+            "unit_price": null,
+            "name_in_store": "Музыкальный центр Sony MHC-V13",
+            "url": "https://idea.uz/product/7411-muzykalnyj-centr-sony-mhc-v13"
+          }
+        ]
+      }
+    ],
+    "medicine": [
+      {
+        "family_id": "f23066",
+        "name": "Omeprazol 20 mg kapsulalar №30",
+        "brand": "Nobel Pharmsanoat",
+        "category_code": "medicine",
+        "subcategory": "Аптечные препараты (OTC)",
+        "pack": "№30",
+        "stores_count": 7,
+        "min_price": 15400,
+        "max_price": 21400,
+        "median_price": 17500,
+        "savings_uzs": 6000,
+        "savings_pct": 28,
+        "cheapest_store": "Elmida Farm Plus №94",
+        "offers": [
+          {
+            "store_id": "arzon_elmida_farm_plus_94_5259881049000010",
+            "store_name": "Elmida Farm Plus №94",
+            "price": 15400,
+            "old_price": null,
+            "unit_price": 513,
+            "name_in_store": "Omeprazol 20 mg kapsulalar №30",
+            "url": "https://arzonapteka.uz/ru"
+          },
+          {
+            "store_id": "arzon_mivora_pharm_222_5259881049000009",
+            "store_name": "Mivora Pharm №222",
+            "price": 16400,
+            "old_price": null,
+            "unit_price": 547,
+            "name_in_store": "Omeprazol 20 mg kapsulalar №30",
+            "url": "https://arzonapteka.uz/ru"
+          },
+          {
+            "store_id": "arzon_zarvin_dori_42_5259881049000012",
+            "store_name": "Zarvin Dori №42",
+            "price": 16700,
+            "old_price": null,
+            "unit_price": 557,
+            "name_in_store": "Omeprazol 20 mg kapsulalar №30",
+            "url": "https://arzonapteka.uz/ru"
+          },
+          {
+            "store_id": "arzon_altezo_farm_272_5259881049000005",
+            "store_name": "Altezo Farm №272",
+            "price": 17500,
+            "old_price": null,
+            "unit_price": 583,
+            "name_in_store": "Omeprazol 20 mg kapsulalar №30",
+            "url": "https://arzonapteka.uz/ru"
+          },
+          {
+            "store_id": "arzon_orzuna_farm_plus_357_5259881049000011",
+            "store_name": "Orzuna Farm Plus №357",
+            "price": 20400,
+            "old_price": null,
+            "unit_price": 680,
+            "name_in_store": "Omeprazol 20 mg kapsulalar №30",
+            "url": "https://arzonapteka.uz/ru"
+          },
+          {
+            "store_id": "arzon_tarvex_farm_251_5259881049000001",
+            "store_name": "Tarvex Farm №251",
+            "price": 20800,
+            "old_price": null,
+            "unit_price": 693,
+            "name_in_store": "Omeprazol 20 mg kapsulalar №30",
+            "url": "https://arzonapteka.uz/ru"
+          },
+          {
+            "store_id": "arzon_dorvana_med_servis_28_5259881049000003",
+            "store_name": "Dorvana Med Servis №28",
+            "price": 21400,
+            "old_price": null,
+            "unit_price": 713,
+            "name_in_store": "Omeprazol 20 mg kapsulalar №30",
+            "url": "https://arzonapteka.uz/ru"
+          }
+        ]
+      },
+      {
+        "family_id": "f23060",
+        "name": "Azitromitsin 500 mg tabletkalar №3",
+        "brand": "Dentafill Plyus",
+        "category_code": "medicine",
+        "subcategory": "Аптечные препараты (OTC)",
+        "pack": "№3",
+        "stores_count": 7,
+        "min_price": 24000,
+        "max_price": 32200,
+        "median_price": 27600,
+        "savings_uzs": 8200,
+        "savings_pct": 25,
+        "cheapest_store": "Altezo Dori №264",
+        "offers": [
+          {
+            "store_id": "arzon_altezo_dori_264_5259881049000008",
+            "store_name": "Altezo Dori №264",
+            "price": 24000,
+            "old_price": null,
+            "unit_price": 8000,
+            "name_in_store": "Azitromitsin 500 mg tabletkalar №3",
+            "url": "https://arzonapteka.uz/ru"
+          },
+          {
+            "store_id": "arzon_nurvex_farm_207_5259881049000002",
+            "store_name": "Nurvex Farm №207",
+            "price": 25400,
+            "old_price": null,
+            "unit_price": 8467,
+            "name_in_store": "Azitromitsin 500 mg tabletkalar №3",
+            "url": "https://arzonapteka.uz/ru"
+          },
+          {
+            "store_id": "arzon_zarvin_dori_319_5259881049000007",
+            "store_name": "Zarvin Dori №319",
+            "price": 26600,
+            "old_price": null,
+            "unit_price": 8867,
+            "name_in_store": "Azitromitsin 500 mg tabletkalar №3",
+            "url": "https://arzonapteka.uz/ru"
+          },
+          {
+            "store_id": "arzon_nurvex_farm_plus_38_5259881049000006",
+            "store_name": "Nurvex Farm Plus №38",
+            "price": 27600,
+            "old_price": null,
+            "unit_price": 9200,
+            "name_in_store": "Azitromitsin 500 mg tabletkalar №3",
+            "url": "https://arzonapteka.uz/ru"
+          },
+          {
+            "store_id": "arzon_tarvex_farm_251_5259881049000001",
+            "store_name": "Tarvex Farm №251",
+            "price": 30000,
+            "old_price": null,
+            "unit_price": 10000,
+            "name_in_store": "Azitromitsin 500 mg tabletkalar №3",
+            "url": "https://arzonapteka.uz/ru"
+          },
+          {
+            "store_id": "arzon_elmida_med_24_5259881049000004",
+            "store_name": "Elmida Med №24",
+            "price": 31700,
+            "old_price": null,
+            "unit_price": 10567,
+            "name_in_store": "Azitromitsin 500 mg tabletkalar №3",
+            "url": "https://arzonapteka.uz/ru"
+          },
+          {
+            "store_id": "arzon_ulmex_farm_plus_353_5259881049000000",
+            "store_name": "Ulmex Farm Plus №353",
+            "price": 32200,
+            "old_price": null,
+            "unit_price": 10733,
+            "name_in_store": "Azitromitsin 500 mg tabletkalar №3",
+            "url": "https://arzonapteka.uz/ru"
+          }
+        ]
+      },
+      {
+        "family_id": "f23068",
+        "name": "Analgin 500 mg tabletkalar №10",
+        "brand": "Uzkimyofarm",
+        "category_code": "medicine",
+        "subcategory": "Аптечные препараты (OTC)",
+        "pack": "№10",
+        "stores_count": 6,
+        "min_price": 4600,
+        "max_price": 6200,
+        "median_price": 5550,
+        "savings_uzs": 1600,
+        "savings_pct": 26,
+        "cheapest_store": "Nurvex Farm №207",
+        "offers": [
+          {
+            "store_id": "arzon_nurvex_farm_207_5259881049000002",
+            "store_name": "Nurvex Farm №207",
+            "price": 4600,
+            "old_price": null,
+            "unit_price": 460,
+            "name_in_store": "Analgin 500 mg tabletkalar №10",
+            "url": "https://arzonapteka.uz/ru"
+          },
+          {
+            "store_id": "arzon_dorvana_med_servis_28_5259881049000003",
+            "store_name": "Dorvana Med Servis №28",
+            "price": 4700,
+            "old_price": null,
+            "unit_price": 470,
+            "name_in_store": "Analgin 500 mg tabletkalar №10",
+            "url": "https://arzonapteka.uz/ru"
+          },
+          {
+            "store_id": "arzon_zarvin_dori_42_5259881049000012",
+            "store_name": "Zarvin Dori №42",
+            "price": 5400,
+            "old_price": null,
+            "unit_price": 540,
+            "name_in_store": "Analgin 500 mg tabletkalar №10",
+            "url": "https://arzonapteka.uz/ru"
+          },
+          {
+            "store_id": "arzon_elmida_farm_plus_94_5259881049000010",
+            "store_name": "Elmida Farm Plus №94",
+            "price": 5700,
+            "old_price": null,
+            "unit_price": 570,
+            "name_in_store": "Analgin 500 mg tabletkalar №10",
+            "url": "https://arzonapteka.uz/ru"
+          },
+          {
+            "store_id": "arzon_orzuna_farm_plus_357_5259881049000011",
+            "store_name": "Orzuna Farm Plus №357",
+            "price": 6100,
+            "old_price": null,
+            "unit_price": 610,
+            "name_in_store": "Analgin 500 mg tabletkalar №10",
+            "url": "https://arzonapteka.uz/ru"
+          },
+          {
+            "store_id": "arzon_elmida_med_24_5259881049000004",
+            "store_name": "Elmida Med №24",
+            "price": 6200,
+            "old_price": null,
+            "unit_price": 620,
+            "name_in_store": "Analgin 500 mg tabletkalar №10",
+            "url": "https://arzonapteka.uz/ru"
+          }
+        ]
+      },
+      {
+        "family_id": "f23070",
+        "name": "Ibuprofen 400 mg tabletkalar №20",
+        "brand": "Remedy Group",
+        "category_code": "medicine",
+        "subcategory": "Аптечные препараты (OTC)",
+        "pack": "№20",
+        "stores_count": 6,
+        "min_price": 12600,
+        "max_price": 16100,
+        "median_price": 14850,
+        "savings_uzs": 3500,
+        "savings_pct": 22,
+        "cheapest_store": "Elmida Farm Plus №94",
+        "offers": [
+          {
+            "store_id": "arzon_elmida_farm_plus_94_5259881049000010",
+            "store_name": "Elmida Farm Plus №94",
+            "price": 12600,
+            "old_price": null,
+            "unit_price": 630,
+            "name_in_store": "Ibuprofen 400 mg tabletkalar №20",
+            "url": "https://arzonapteka.uz/ru"
+          },
+          {
+            "store_id": "arzon_altezo_dori_264_5259881049000008",
+            "store_name": "Altezo Dori №264",
+            "price": 14100,
+            "old_price": null,
+            "unit_price": 705,
+            "name_in_store": "Ibuprofen 400 mg tabletkalar №20",
+            "url": "https://arzonapteka.uz/ru"
+          },
+          {
+            "store_id": "arzon_kemzar_farm_352_5259881049000014",
+            "store_name": "Kemzar Farm №352",
+            "price": 14600,
+            "old_price": null,
+            "unit_price": 730,
+            "name_in_store": "Ibuprofen 400 mg tabletkalar №20",
+            "url": "https://arzonapteka.uz/ru"
+          },
+          {
+            "store_id": "arzon_dorvana_med_servis_28_5259881049000003",
+            "store_name": "Dorvana Med Servis №28",
+            "price": 15100,
+            "old_price": null,
+            "unit_price": 755,
+            "name_in_store": "Ibuprofen 400 mg tabletkalar №20",
+            "url": "https://arzonapteka.uz/ru"
+          },
+          {
+            "store_id": "arzon_zarvin_dori_319_5259881049000007",
+            "store_name": "Zarvin Dori №319",
+            "price": 15100,
+            "old_price": null,
+            "unit_price": 755,
+            "name_in_store": "Ibuprofen 400 mg tabletkalar №20",
+            "url": "https://arzonapteka.uz/ru"
+          },
+          {
+            "store_id": "arzon_bexora_med_servis_294_5259881049000013",
+            "store_name": "Bexora Med Servis №294",
+            "price": 16100,
+            "old_price": null,
+            "unit_price": 805,
+            "name_in_store": "Ibuprofen 400 mg tabletkalar №20",
+            "url": "https://arzonapteka.uz/ru"
+          }
+        ]
+      },
+      {
+        "family_id": "f23073",
+        "name": "Linex kapsulalar №16",
+        "brand": "Sandoz",
+        "category_code": "medicine",
+        "subcategory": "Аптечные препараты (OTC)",
+        "pack": "№16",
+        "stores_count": 6,
+        "min_price": 49700,
+        "max_price": 63100,
+        "median_price": 53400,
+        "savings_uzs": 13400,
+        "savings_pct": 21,
+        "cheapest_store": "Zarvin Dori №42",
+        "offers": [
+          {
+            "store_id": "arzon_zarvin_dori_42_5259881049000012",
+            "store_name": "Zarvin Dori №42",
+            "price": 49700,
+            "old_price": null,
+            "unit_price": 3106,
+            "name_in_store": "Linex kapsulalar №16",
+            "url": "https://arzonapteka.uz/ru"
+          },
+          {
+            "store_id": "arzon_kemzar_farm_352_5259881049000014",
+            "store_name": "Kemzar Farm №352",
+            "price": 51400,
+            "old_price": null,
+            "unit_price": 3212,
+            "name_in_store": "Linex kapsulalar №16",
+            "url": "https://arzonapteka.uz/ru"
+          },
+          {
+            "store_id": "arzon_altezo_farm_272_5259881049000005",
+            "store_name": "Altezo Farm №272",
+            "price": 51800,
+            "old_price": null,
+            "unit_price": 3238,
+            "name_in_store": "Linex kapsulalar №16",
+            "url": "https://arzonapteka.uz/ru"
+          },
+          {
+            "store_id": "arzon_mivora_pharm_222_5259881049000009",
+            "store_name": "Mivora Pharm №222",
+            "price": 55000,
+            "old_price": null,
+            "unit_price": 3438,
+            "name_in_store": "Linex kapsulalar №16",
+            "url": "https://arzonapteka.uz/ru"
+          },
+          {
+            "store_id": "arzon_bexora_med_servis_294_5259881049000013",
+            "store_name": "Bexora Med Servis №294",
+            "price": 62900,
+            "old_price": null,
+            "unit_price": 3931,
+            "name_in_store": "Linex kapsulalar №16",
+            "url": "https://arzonapteka.uz/ru"
+          },
+          {
+            "store_id": "arzon_elmida_med_24_5259881049000004",
+            "store_name": "Elmida Med №24",
+            "price": 63100,
+            "old_price": null,
+            "unit_price": 3944,
+            "name_in_store": "Linex kapsulalar №16",
+            "url": "https://arzonapteka.uz/ru"
+          }
+        ]
+      },
+      {
+        "family_id": "f23063",
+        "name": "Mezim forte tabletkalar №20",
+        "brand": "Berlin-Chemie",
+        "category_code": "medicine",
+        "subcategory": "Аптечные препараты (OTC)",
+        "pack": "№20",
+        "stores_count": 5,
+        "min_price": 26000,
+        "max_price": 35700,
+        "median_price": 30200,
+        "savings_uzs": 9700,
+        "savings_pct": 27,
+        "cheapest_store": "Dorvana Med Servis №28",
+        "offers": [
+          {
+            "store_id": "arzon_dorvana_med_servis_28_5259881049000003",
+            "store_name": "Dorvana Med Servis №28",
+            "price": 26000,
+            "old_price": null,
+            "unit_price": 1300,
+            "name_in_store": "Mezim forte tabletkalar №20",
+            "url": "https://arzonapteka.uz/ru"
+          },
+          {
+            "store_id": "arzon_bexora_med_servis_294_5259881049000013",
+            "store_name": "Bexora Med Servis №294",
+            "price": 27700,
+            "old_price": null,
+            "unit_price": 1385,
+            "name_in_store": "Mezim forte tabletkalar №20",
+            "url": "https://arzonapteka.uz/ru"
+          },
+          {
+            "store_id": "arzon_zarvin_dori_319_5259881049000007",
+            "store_name": "Zarvin Dori №319",
+            "price": 30200,
+            "old_price": null,
+            "unit_price": 1510,
+            "name_in_store": "Mezim forte tabletkalar №20",
+            "url": "https://arzonapteka.uz/ru"
+          },
+          {
+            "store_id": "arzon_tarvex_farm_251_5259881049000001",
+            "store_name": "Tarvex Farm №251",
+            "price": 34100,
+            "old_price": null,
+            "unit_price": 1705,
+            "name_in_store": "Mezim forte tabletkalar №20",
+            "url": "https://arzonapteka.uz/ru"
+          },
+          {
+            "store_id": "arzon_orzuna_farm_plus_357_5259881049000011",
+            "store_name": "Orzuna Farm Plus №357",
+            "price": 35700,
+            "old_price": null,
+            "unit_price": 1785,
+            "name_in_store": "Mezim forte tabletkalar №20",
+            "url": "https://arzonapteka.uz/ru"
+          }
+        ]
+      },
+      {
+        "family_id": "f23072",
+        "name": "Ambroksol 30 mg tabletkalar №20",
+        "brand": "Radiks",
+        "category_code": "medicine",
+        "subcategory": "Аптечные препараты (OTC)",
+        "pack": "№20",
+        "stores_count": 5,
+        "min_price": 9500,
+        "max_price": 12300,
+        "median_price": 10300,
+        "savings_uzs": 2800,
+        "savings_pct": 23,
+        "cheapest_store": "Orzuna Farm Plus №357",
+        "offers": [
+          {
+            "store_id": "arzon_orzuna_farm_plus_357_5259881049000011",
+            "store_name": "Orzuna Farm Plus №357",
+            "price": 9500,
+            "old_price": null,
+            "unit_price": 475,
+            "name_in_store": "Ambroksol 30 mg tabletkalar №20",
+            "url": "https://arzonapteka.uz/ru"
+          },
+          {
+            "store_id": "arzon_altezo_farm_272_5259881049000005",
+            "store_name": "Altezo Farm №272",
+            "price": 10000,
+            "old_price": null,
+            "unit_price": 500,
+            "name_in_store": "Ambroksol 30 mg tabletkalar №20",
+            "url": "https://arzonapteka.uz/ru"
+          },
+          {
+            "store_id": "arzon_zarvin_dori_319_5259881049000007",
+            "store_name": "Zarvin Dori №319",
+            "price": 10300,
+            "old_price": null,
+            "unit_price": 515,
+            "name_in_store": "Ambroksol 30 mg tabletkalar №20",
+            "url": "https://arzonapteka.uz/ru"
+          },
+          {
+            "store_id": "arzon_elmida_med_24_5259881049000004",
+            "store_name": "Elmida Med №24",
+            "price": 11200,
+            "old_price": null,
+            "unit_price": 560,
+            "name_in_store": "Ambroksol 30 mg tabletkalar №20",
+            "url": "https://arzonapteka.uz/ru"
+          },
+          {
+            "store_id": "arzon_mivora_pharm_222_5259881049000009",
+            "store_name": "Mivora Pharm №222",
+            "price": 12300,
+            "old_price": null,
+            "unit_price": 615,
+            "name_in_store": "Ambroksol 30 mg tabletkalar №20",
+            "url": "https://arzonapteka.uz/ru"
+          }
+        ]
+      },
+      {
+        "family_id": "f23069",
+        "name": "Loratadin 10 mg tabletkalar №10",
+        "brand": "Merrymed Farm",
+        "category_code": "medicine",
+        "subcategory": "Аптечные препараты (OTC)",
+        "pack": "№10",
+        "stores_count": 5,
+        "min_price": 9500,
+        "max_price": 11900,
+        "median_price": 10700,
+        "savings_uzs": 2400,
+        "savings_pct": 20,
+        "cheapest_store": "Altezo Dori №264",
+        "offers": [
+          {
+            "store_id": "arzon_altezo_dori_264_5259881049000008",
+            "store_name": "Altezo Dori №264",
+            "price": 9500,
+            "old_price": null,
+            "unit_price": 950,
+            "name_in_store": "Loratadin 10 mg tabletkalar №10",
+            "url": "https://arzonapteka.uz/ru"
+          },
+          {
+            "store_id": "arzon_nurvex_farm_plus_38_5259881049000006",
+            "store_name": "Nurvex Farm Plus №38",
+            "price": 10200,
+            "old_price": null,
+            "unit_price": 1020,
+            "name_in_store": "Loratadin 10 mg tabletkalar №10",
+            "url": "https://arzonapteka.uz/ru"
+          },
+          {
+            "store_id": "arzon_nurvex_farm_207_5259881049000002",
+            "store_name": "Nurvex Farm №207",
+            "price": 10700,
+            "old_price": null,
+            "unit_price": 1070,
+            "name_in_store": "Loratadin 10 mg tabletkalar №10",
+            "url": "https://arzonapteka.uz/ru"
+          },
+          {
+            "store_id": "arzon_altezo_farm_272_5259881049000005",
+            "store_name": "Altezo Farm №272",
+            "price": 11000,
+            "old_price": null,
+            "unit_price": 1100,
+            "name_in_store": "Loratadin 10 mg tabletkalar №10",
+            "url": "https://arzonapteka.uz/ru"
+          },
+          {
+            "store_id": "arzon_kemzar_farm_352_5259881049000014",
+            "store_name": "Kemzar Farm №352",
+            "price": 11900,
+            "old_price": null,
+            "unit_price": 1190,
+            "name_in_store": "Loratadin 10 mg tabletkalar №10",
+            "url": "https://arzonapteka.uz/ru"
+          }
+        ]
+      }
+    ]
+  },
+  "discount_stats": {
+    "total_with_old_price": 2058,
+    "verified_deals": 1774,
+    "suspicious_discounts": 6
+  },
+  "with_barcode": 9555,
+  "with_unit_price": 11628,
+  "with_brand": 14510
+}
