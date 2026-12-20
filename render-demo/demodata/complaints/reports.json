@@ -1,0 +1,59 @@
+[
+  {
+    "file": "milk.png",
+    "report": {
+      "product": "Молоко 2,5%",
+      "kind": "expired",
+      "observed_on": "2026-12-19",
+      "expires_on": "2026-12-16",
+      "store": "ДЕМО · Лавка № 1",
+      "address": "Ташкент, учебный квартал, павильон 1",
+      "details": "На полке в холодильнике стоит молоко со сроком годности до 16 декабря. Сегодня уже 19 декабря. Прикладываю снимок маркировки.",
+      "id": "FP-3E7E97C20F5C5B27",
+      "created_at": "2026-12-20T05:34:42.727328+00:00",
+      "status": "pending",
+      "decided_at": null,
+      "reason": null,
+      "demo": true,
+      "photo_count": 1
+    }
+  },
+  {
+    "file": "bread.png",
+    "report": {
+      "product": "Хлеб пшеничный в нарезке",
+      "kind": "unsafe",
+      "observed_on": "2026-12-19",
+      "store": "ДЕМО · Лавка № 1",
+      "address": "Ташкент, учебный квартал, павильон 1",
+      "details": "Через закрытый пакет на ломтике хлеба видны зелёные пятна, похожие на плесень. Прошу проверить партию в хлебном отделе.",
+      "id": "FP-6F6CCE486E6055C6",
+      "created_at": "2026-12-20T05:34:42.727391+00:00",
+      "status": "pending",
+      "decided_at": null,
+      "reason": null,
+      "demo": true,
+      "photo_count": 1,
+      "expires_on": null
+    }
+  },
+  {
+    "file": "eggs.png",
+    "report": {
+      "product": "Яйца куриные, 6 шт.",
+      "kind": "unsafe",
+      "observed_on": "2026-12-19",
+      "store": "ДЕМО · Лавка № 2",
+      "address": "Ташкент, учебный квартал, павильон 2",
+      "details": "Перед покупкой открыл коробку. У одного яйца разбита скорлупа, на дне видны следы белка. Коробка стояла на полке с целыми упаковками.",
+      "id": "FP-51BA713943655D30",
+      "created_at": "2026-12-20T05:34:42.727396+00:00",
+      "status": "pending",
+      "decided_at": null,
+      "reason": null,
+      "demo": true,
+      "photo_count": 1,
+      "expires_on": null
+    }
+  }
+]

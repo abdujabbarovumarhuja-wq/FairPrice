@@ -1,0 +1,212 @@
+{
+  "FAKE_DISCOUNT": [
+    {
+      "act": "Oʻzbekiston Respublikasida chakana savdo qoidalarini hamda Oʻzbekiston Respublikasida umumiy ovqatlanish mahsulotlarini (xizmatlarini) ishlab chiqarish va sotish qoidalarini tasdiqlash toʻgʻrisida",
+      "act_no": "75",
+      "date": "2003-02-13",
+      "article": "1-ilova, 187²²-band, ikkinchi xatboshi",
+      "lex_url": "https://lex.uz/docs/-243235#-7808407",
+      "quote_uz": "Chegirmada koʻrsatilgan chegirma narxgacha boʻlgan narx chegirma eʼlon qilingunga qadar oxirgi 30 kundagi eng past narx boʻlishi lozim (qishloq xoʻjaligi mahsulotlari bundan mustasno).",
+      "status": "fact_basis",
+      "definition_uz": "Koʻrsatilgan chegirmagacha narx oldingi 30 kunning eng past narxi bilan solishtiriladi. Qishloq xoʻjaligi mahsulotlari ushbu talabdan mustasno. Inspektor mahsulotga istisno tatbiq etilishini, bir xil tovar va shartlar solishtirilganini hamda narx dalillarini tekshiradi. Tizimning FAKT belgisi huquqiy aybdorlik haqidagi qaror emas.",
+      "definition_i18n": {
+        "uz": "Koʻrsatilgan chegirmagacha narx oldingi 30 kunning eng past narxi bilan solishtiriladi. Qishloq xoʻjaligi mahsulotlari ushbu talabdan mustasno. Inspektor mahsulotga istisno tatbiq etilishini, bir xil tovar va shartlar solishtirilganini hamda narx dalillarini tekshiradi. Tizimning FAKT belgisi huquqiy aybdorlik haqidagi qaror emas.",
+        "ru": "Указанная цена до скидки сопоставляется с минимальной ценой за предыдущие 30 дней. Сельскохозяйственная продукция исключена из этого требования. Инспектор проверяет применимость исключения, сопоставимость товара и условий и ценовые доказательства. Метка ФАКТ не является решением о юридической виновности.",
+        "en": "The displayed pre-discount price is compared with the lowest price in the preceding 30 days. Agricultural products are exempt from this requirement. The inspector checks the exemption, comparable goods and terms, and price evidence. The FACT label is not a legal finding of guilt."
+      },
+      "source_location": "1-ilova, 187²²-band, ikkinchi xatboshi",
+      "source_version": "2026-12-03",
+      "act_i18n": {
+        "uz": "Oʻzbekiston Respublikasida chakana savdo qoidalarini hamda Oʻzbekiston Respublikasida umumiy ovqatlanish mahsulotlarini (xizmatlarini) ishlab chiqarish va sotish qoidalarini tasdiqlash toʻgʻrisida",
+        "ru": "Об утверждении правил розничной торговли и правил производства и реализации продукции (услуг) общественного питания в Республике Узбекистан",
+        "en": "On approval of retail trade rules and rules for production and sale of public catering products (services) in the Republic of Uzbekistan"
+      }
+    }
+  ],
+  "NO_NOTICE_INCREASE": [
+    {
+      "act": "Narx oshishi haqida oldindan xabar berish — loyiha taklifi",
+      "act_no": null,
+      "date": null,
+      "lex_url": "https://lex.uz/",
+      "article": null,
+      "quote_uz": null,
+      "definition_uz": "Narx oshishidan 48 soat oldin xabarnoma berish — mentor maslahati asosidagi loyiha taklifi. Tekshirilgan hujjatlardan bu umumiy talabni tasdiqlovchi modda keltirilmaydi. Lex.uz havolasi maʼlumot uchun, normaga dalil emas.",
+      "definition_i18n": {
+        "uz": "Narx oshishidan 48 soat oldin xabarnoma berish — mentor maslahati asosidagi loyiha taklifi. Tekshirilgan hujjatlardan bu umumiy talabni tasdiqlovchi modda keltirilmaydi. Lex.uz havolasi maʼlumot uchun, normaga dalil emas.",
+        "ru": "Уведомление за 48 часов до повышения цены — предложение проекта по совету ментора. Статья из проверенных документов, устанавливающая такое общее требование, не приводится. Ссылка на Lex.uz справочная, не доказательство действующей нормы.",
+        "en": "Notice 48 hours before a price increase is a project proposal based on mentor advice. No article from the checked documents is cited as establishing this general requirement. The Lex.uz link is a reference, not evidence of an effective rule."
+      },
+      "status": "proposal",
+      "act_i18n": {
+        "uz": "Narx oshishi haqida oldindan xabar berish — loyiha taklifi",
+        "ru": "Предварительное уведомление о повышении цены — предложение проекта",
+        "en": "Advance price-increase notice — project proposal"
+      }
+    }
+  ],
+  "NOTICE_TOO_LATE": [
+    {
+      "act": "Xabarnomaning 48 soatlik muddati — loyiha taklifi",
+      "act_no": null,
+      "date": null,
+      "lex_url": "https://lex.uz/",
+      "article": null,
+      "quote_uz": null,
+      "definition_uz": "Xabarni narx oshishidan kamida 48 soat oldin yuborish va undan qisqa muddatni kechikish deb belgilash — loyiha mezoni. Bu amaldagi qonun normasi sifatida koʻrsatilmaydi. Lex.uz havolasi umumiy maʼlumot uchun.",
+      "definition_i18n": {
+        "uz": "Xabarni narx oshishidan kamida 48 soat oldin yuborish va undan qisqa muddatni kechikish deb belgilash — loyiha mezoni. Bu amaldagi qonun normasi sifatida koʻrsatilmaydi. Lex.uz havolasi umumiy maʼlumot uchun.",
+        "ru": "Отправка уведомления не менее чем за 48 часов и признание более короткого срока опозданием — критерий проекта. Он не представлен как действующая норма закона. Ссылка на Lex.uz дана для общей справки.",
+        "en": "Requiring notice at least 48 hours in advance and classifying a shorter period as late is a project criterion. It is not presented as an effective statutory requirement. The Lex.uz link is for general reference."
+      },
+      "status": "proposal",
+      "act_i18n": {
+        "uz": "Xabarnomaning 48 soatlik muddati — loyiha taklifi",
+        "ru": "Срок уведомления 48 часов — предложение проекта",
+        "en": "48-hour notice period — project proposal"
+      }
+    }
+  ],
+  "NO_NOTICE_COMMISSION": [
+    {
+      "act": "Komissiya oʻzgarishi haqida xabarnoma — loyiha taklifi",
+      "act_no": null,
+      "date": null,
+      "lex_url": "https://lex.uz/",
+      "article": null,
+      "quote_uz": null,
+      "definition_uz": "Marketpleys komissiyasi oʻzgarishi haqida xabarnoma talab qilish — mentor maslahati asosidagi loyiha taklifi. Ushbu umumiy talab uchun tekshirilgan hujjatlardan modda aniqlanmadi. Lex.uz havolasi maʼlumot uchun; loyiha tekshiruvi qonun buzilganini anglatmaydi.",
+      "definition_i18n": {
+        "uz": "Marketpleys komissiyasi oʻzgarishi haqida xabarnoma talab qilish — mentor maslahati asosidagi loyiha taklifi. Ushbu umumiy talab uchun tekshirilgan hujjatlardan modda aniqlanmadi. Lex.uz havolasi maʼlumot uchun; loyiha tekshiruvi qonun buzilganini anglatmaydi.",
+        "ru": "Уведомление об изменении комиссии маркетплейса — предложение проекта по совету ментора. В проверенных документах статья для такого общего требования не установлена. Ссылка на Lex.uz справочная; срабатывание проверки проекта не означает нарушения закона.",
+        "en": "Requiring notice of a marketplace commission change is a project proposal based on mentor advice. No article establishing this general requirement was identified in the checked documents. The Lex.uz link is a reference; triggering the project check does not mean the law was violated."
+      },
+      "status": "proposal",
+      "act_i18n": {
+        "uz": "Komissiya oʻzgarishi haqida xabarnoma — loyiha taklifi",
+        "ru": "Уведомление об изменении комиссии — предложение проекта",
+        "en": "Commission-change notice — project proposal"
+      }
+    }
+  ],
+  "PRICE_GOUGING": [
+    {
+      "act": "Raqobat toʻgʻrisida",
+      "act_no": "O‘RQ-850",
+      "date": "2023-07-03",
+      "article": "11-modda, birinchi qism",
+      "lex_url": "https://lex.uz/docs/-6518381#-6519613",
+      "quote_uz": "Agar tovarni realizatsiya qilish narxi hamda uni ishlab chiqarish va (yoki) realizatsiya qilish uchun zarur boʻlgan xarajatlar oʻrtasidagi tafovut juda yuqori boʻlsa yoki tovarning sifatini pasaytirish hisobidan qoʻshimcha foyda olishga qaratilgan boʻlsa, tovarning tovar yoki moliya bozorida ustun mavqega ega boʻlgan xoʻjalik yurituvchi subyekt tomonidan belgilanadigan narxi tovarning monopol yuqori narxidir.",
+      "status": "signal_basis",
+      "definition_uz": "Monopol yuqori narxni baholash uchun ustun mavqe hamda narx va xarajatlar tafovuti yoki sifat pasayishi hisobiga foyda olish tekshiriladi. Medianadan ogʻishning oʻzi bu shartlarni isbotlamaydi; detektor chegarasi qonuniy narx chegarasi emas.",
+      "definition_i18n": {
+        "uz": "Monopol yuqori narxni baholash uchun ustun mavqe hamda narx va xarajatlar tafovuti yoki sifat pasayishi hisobiga foyda olish tekshiriladi. Medianadan ogʻishning oʻzi bu shartlarni isbotlamaydi; detektor chegarasi qonuniy narx chegarasi emas.",
+        "ru": "Для оценки монопольно высокой цены проверяются доминирующее положение и соотношение цены с затратами либо прибыль за счёт снижения качества. Отклонение от медианы само по себе этого не доказывает; порог детектора не является законным пределом цены.",
+        "en": "Assessing a monopoly high price requires checking dominance and the price/cost gap or profit from reduced quality. A deviation from the median alone does not establish these conditions; the detector threshold is not a statutory price cap."
+      },
+      "source_location": "11-modda, birinchi qism",
+      "source_version": "2026-12-03",
+      "act_i18n": {
+        "uz": "Raqobat toʻgʻrisida",
+        "ru": "О конкуренции",
+        "en": "On Competition"
+      }
+    }
+  ],
+  "PRICE_ANOMALY": [
+    {
+      "act": "Raqobat toʻgʻrisida",
+      "act_no": "O‘RQ-850",
+      "date": "2023-07-03",
+      "article": "11-modda, birinchi qism",
+      "lex_url": "https://lex.uz/docs/-6518381#-6519613",
+      "quote_uz": "Agar tovarni realizatsiya qilish narxi hamda uni ishlab chiqarish va (yoki) realizatsiya qilish uchun zarur boʻlgan xarajatlar oʻrtasidagi tafovut juda yuqori boʻlsa yoki tovarning sifatini pasaytirish hisobidan qoʻshimcha foyda olishga qaratilgan boʻlsa, tovarning tovar yoki moliya bozorida ustun mavqega ega boʻlgan xoʻjalik yurituvchi subyekt tomonidan belgilanadigan narxi tovarning monopol yuqori narxidir.",
+      "status": "signal_basis",
+      "definition_uz": "Anomaliya yuqori yoki past narx boʻlishi mumkin. Ushbu modda faqat yuqori narx holatiga tegishli; past narx anomaliyasi uchun bevosita huquqiy asos emas. Monopol yuqori narxni baholash uchun ustun mavqe hamda narx va xarajatlar tafovuti yoki sifat pasayishi hisobiga foyda olish tekshiriladi. Medianadan ogʻishning oʻzi bu shartlarni isbotlamaydi; detektor chegarasi qonuniy narx chegarasi emas.",
+      "definition_i18n": {
+        "uz": "Anomaliya yuqori yoki past narx boʻlishi mumkin. Ushbu modda faqat yuqori narx holatiga tegishli; past narx anomaliyasi uchun bevosita huquqiy asos emas. Monopol yuqori narxni baholash uchun ustun mavqe hamda narx va xarajatlar tafovuti yoki sifat pasayishi hisobiga foyda olish tekshiriladi. Medianadan ogʻishning oʻzi bu shartlarni isbotlamaydi; detektor chegarasi qonuniy narx chegarasi emas.",
+        "ru": "Аномалия может означать как высокую, так и низкую цену. Эта статья относится только к высокой цене и не является прямым правовым основанием для аномально низкой цены. Для оценки монопольно высокой цены проверяются доминирующее положение и соотношение цены с затратами либо прибыль за счёт снижения качества. Отклонение от медианы само по себе этого не доказывает; порог детектора не является законным пределом цены.",
+        "en": "An anomaly can be a high or low price. This article applies only to high-price cases and is not a direct legal basis for a low-price anomaly. Assessing a monopoly high price requires checking dominance and the price/cost gap or profit from reduced quality. A deviation from the median alone does not establish these conditions; the detector threshold is not a statutory price cap."
+      },
+      "source_location": "11-modda, birinchi qism",
+      "source_version": "2026-12-03",
+      "act_i18n": {
+        "uz": "Raqobat toʻgʻrisida",
+        "ru": "О конкуренции",
+        "en": "On Competition"
+      }
+    }
+  ],
+  "SYNC_INCREASE": [
+    {
+      "act": "Raqobat toʻgʻrisida",
+      "act_no": "O‘RQ-850",
+      "date": "2023-07-03",
+      "article": "19-modda, ikkinchi qism, ikkinchi xatboshi",
+      "lex_url": "https://lex.uz/docs/-6518381#-6519706",
+      "quote_uz": "narxlarni (tariflarni), chegirmalarni, ustamalarni, qoʻshimcha toʻlovlarni yoki ustama narxlarni sunʼiy ravishda belgilash yoki saqlab turish, erkin bozor narxlarining qaror topishiga toʻsqinlik qilish;",
+      "status": "signal_basis",
+      "definition_uz": "19-moddaning ikkinchi qismi raqobatga qarshi kelishuvlar va muvofiqlashtirilgan harakatlarga taalluqli. Narxni sunʼiy belgilash yoki saqlab turishga qaratilgan kelishuv tekshiriladi. Bir vaqtda narx oshishi oʻz-oʻzidan kelishuv yoki kartelni isbotlamaydi.",
+      "definition_i18n": {
+        "uz": "19-moddaning ikkinchi qismi raqobatga qarshi kelishuvlar va muvofiqlashtirilgan harakatlarga taalluqli. Narxni sunʼiy belgilash yoki saqlab turishga qaratilgan kelishuv tekshiriladi. Bir vaqtda narx oshishi oʻz-oʻzidan kelishuv yoki kartelni isbotlamaydi.",
+        "ru": "Часть вторая статьи 19 относится к антиконкурентным соглашениям и согласованным действиям. Проверяется соглашение об искусственном установлении или поддержании цен. Одновременное повышение цен само по себе не доказывает соглашение или картель.",
+        "en": "Article 19, part two concerns anti-competitive agreements and concerted actions. An agreement aimed at artificially setting or maintaining prices must be investigated. Simultaneous price increases alone do not prove an agreement or cartel."
+      },
+      "source_location": "19-modda, ikkinchi qism, ikkinchi xatboshi",
+      "source_version": "2026-12-03",
+      "act_i18n": {
+        "uz": "Raqobat toʻgʻrisida",
+        "ru": "О конкуренции",
+        "en": "On Competition"
+      }
+    }
+  ],
+  "INSTALLMENT_MARKUP": [
+    {
+      "act": "Isteʼmolchilarning huquqlarini himoya qilish toʻgʻrisida",
+      "act_no": "221-I",
+      "date": "1996-04-26",
+      "article": "6-modda, ikkinchi qism, beshinchi xatboshi",
+      "lex_url": "https://lex.uz/docs/-4704?ONDATE=23.01.2025#-5962216",
+      "quote_uz": "narxi (tarifi) va sotib olish shartlari;",
+      "status": "signal_basis",
+      "definition_uz": "Tovar haqidagi maʼlumotda narx va sotib olish shartlari koʻrsatilishi kerak. Toʻlovlar yigʻindisi naqd narxdan yuqori boʻlsa, inspektor jami toʻlov va shartlar toʻgʻri ochiqlanganini tekshiradi. Muddatli toʻlov ustamasining oʻzi qonun buzilishi emas; hisoblangan farq faqat signal.",
+      "definition_i18n": {
+        "uz": "Tovar haqidagi maʼlumotda narx va sotib olish shartlari koʻrsatilishi kerak. Toʻlovlar yigʻindisi naqd narxdan yuqori boʻlsa, inspektor jami toʻlov va shartlar toʻgʻri ochiqlanganini tekshiradi. Muddatli toʻlov ustamasining oʻzi qonun buzilishi emas; hisoblangan farq faqat signal.",
+        "ru": "Информация о товаре должна содержать цену и условия приобретения. Если сумма платежей выше цены при немедленной оплате, инспектор проверяет раскрытие полной суммы и условий. Сама по себе наценка за рассрочку не является нарушением; рассчитанная разница — только сигнал.",
+        "en": "Product information must include the price and purchase terms. When instalments total more than the upfront price, the inspector checks disclosure of the total and terms. An instalment premium is not by itself a violation; the calculated difference is only a signal."
+      },
+      "source_location": "6-modda, ikkinchi qism, beshinchi xatboshi",
+      "source_version": "2025-01-23",
+      "act_i18n": {
+        "uz": "Isteʼmolchilarning huquqlarini himoya qilish toʻgʻrisida",
+        "ru": "О защите прав потребителей",
+        "en": "On Consumer Rights Protection"
+      }
+    }
+  ],
+  "FAKE_SCARCITY": [
+    {
+      "act": "Isteʼmolchilarning huquqlarini himoya qilish toʻgʻrisida",
+      "act_no": "221-I",
+      "date": "1996-04-26",
+      "article": "6-modda, birinchi qism",
+      "lex_url": "https://lex.uz/docs/-4704?ONDATE=23.01.2025#-5962152",
+      "quote_uz": "Ishlab chiqaruvchi (ijrochi, sotuvchi) isteʼmolchiga oʻzi realizatsiya qilayotgan tovar (ish, xizmat)lar haqida oʻz vaqtida zarur, toʻgʻri va tushunarli maʼlumot berishi shart.",
+      "status": "signal_basis",
+      "definition_uz": "Sotuvchi tovar haqida zarur, toʻgʻri va tushunarli maʼlumot berishi shart. Oʻzgarmayotgan «dona qoldi» yozuvi axborotning haqqoniyligini tekshirishga asos boʻlishi mumkin, ammo u yolgʻon maʼlumot yoki sunʼiy tanqislikni oʻzi isbotlamaydi.",
+      "definition_i18n": {
+        "uz": "Sotuvchi tovar haqida zarur, toʻgʻri va tushunarli maʼlumot berishi shart. Oʻzgarmayotgan «dona qoldi» yozuvi axborotning haqqoniyligini tekshirishga asos boʻlishi mumkin, ammo u yolgʻon maʼlumot yoki sunʼiy tanqislikni oʻzi isbotlamaydi.",
+        "ru": "Продавец должен предоставлять необходимую, достоверную и понятную информацию о товаре. Неизменный счётчик остатка может служить поводом проверить достоверность, но сам по себе не доказывает ложную информацию или искусственный дефицит.",
+        "en": "The seller must provide necessary, accurate and understandable product information. An unchanged remaining-stock counter may justify checking accuracy, but does not by itself prove false information or artificial scarcity."
+      },
+      "source_location": "6-modda, birinchi qism",
+      "source_version": "2025-01-23",
+      "act_i18n": {
+        "uz": "Isteʼmolchilarning huquqlarini himoya qilish toʻgʻrisida",
+        "ru": "О защите прав потребителей",
+        "en": "On Consumer Rights Protection"
+      }
+    }
+  ]
+}
